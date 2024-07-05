@@ -1,0 +1,1 @@
+This is a customer footer for the Wiki Test repo wiki.
