@@ -1,5 +1,10 @@
-# Welcome to the wiki-test wiki!
+# List of design principles for documents and websites 
 
-This is a test to see how to edit wikis in GitHub.
+Document design principles
 
-[This links to the second page.](https://github.com/alanbowman1/wiki-test/wiki/New-Wiki-Page)
+[Don't Make Me Think](https://github.com/alanbowman1/wiki-test/wiki/DontMakeMeThink)  
+[Non-Designers Design Book](https://github.com/alanbowman1/wiki-test/wiki/NonDesigner)  
+[Designing Visual Language](https://github.com/alanbowman1/wiki-test/wiki/VisualLanguage)  
+[Tech Comm Basics](https://github.com/alanbowman1/wiki-test/wiki/TechCommBasics)  
+
+

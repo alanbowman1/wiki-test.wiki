@@ -1,1 +1,1 @@
-Footer text for Wiki Test wiki
+Document Design Principles Wiki
