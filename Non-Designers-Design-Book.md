@@ -7,5 +7,5 @@ Repeat visual elements of the design throughout the piece. You can repeat colors
 
 **Alignment**   
 Nothing should be placed on the page arbitrarily. Every element should have some visual connection with another element on the page. This create a clean, sophisticated, fresh look.   
-**Proximity** 
+**Proximity**  
 Items relating to each other should be grouped close together. When several items are in close proximity to each other, they become one visual unit rather than several separate units. This helps organize information, reduces clutter, and gives the reader a clear structure. 
