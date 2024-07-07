@@ -23,9 +23,10 @@ Make sure checked state is the positive state.
 1. Way out
 1. Decision 
 
-[[/images/ConfirmationPattern.png|Confirmation Message Pattern]]
+[[/images/ConfirmationPattern.png|Confirmation Message Pattern]]  
+[[/images/ConfirmationPatternExample.png|Confirmation Message Example]]  
 
-Don't let designers make the primary button the way back... meaning, if the primary button is something the business doesn't want them to do, don't let the designers use the primary button to make them do what the business wants instead of what the user is trying to do. 
+Don't let designers make the primary button the way back. Meaning, if the primary button is something the business doesn't want the user to do, don't let the designers use the primary button to make the user do what the business wants instead of what the user is trying to do. 
 
 ### Notifications 
 * Inform or remind a person to engage with the experience. 
